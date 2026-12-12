@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "min_box_area_ratio": 0.0003,
+  "max_box_area_ratio": 0.85,
+  "min_aspect_ratio": 0.125,
+  "max_aspect_ratio": 8.0,
+  "collect_zero_detection": true,
+  "collect_unknown_label": true,
+  "collect_none_box": true,
+  "collect_bad_box": true,
+  "collect_manual_review_errors": true,
+  "high_duplicate_count_threshold": 40,
+  "known_source_result_pattern": "fruit_locations_*.json"
+}

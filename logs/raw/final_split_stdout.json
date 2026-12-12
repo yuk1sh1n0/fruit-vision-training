@@ -1,0 +1,14 @@
+{
+  "seed": 20260716,
+  "total": 110,
+  "splits": {
+    "test": 16,
+    "val": 16,
+    "train": 78
+  },
+  "files": {
+    "test": "D:\\date\\contemporary file\\locateanything_pro_workflow\\datasets\\v1_seed\\test.jsonl",
+    "val": "D:\\date\\contemporary file\\locateanything_pro_workflow\\datasets\\v1_seed\\val.jsonl",
+    "train": "D:\\date\\contemporary file\\locateanything_pro_workflow\\datasets\\v1_seed\\train.jsonl"
+  }
+}

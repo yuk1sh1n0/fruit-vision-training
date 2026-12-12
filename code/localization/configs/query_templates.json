@@ -1,0 +1,26 @@
+{
+  "apple": [
+    "apple</c>red apple</c>green apple",
+    "round apple fruit"
+  ],
+  "peach": [
+    "peach</c>nectarine</c>apple",
+    "round peach fruit"
+  ],
+  "orange": [
+    "orange</c>citrus</c>lemon",
+    "round orange citrus fruit"
+  ],
+  "grape": [
+    "grape</c>grape cluster",
+    "small grapes in a cluster"
+  ],
+  "strawberry": [
+    "strawberry",
+    "red strawberry fruit"
+  ],
+  "tomato": [
+    "tomato</c>apple",
+    "round red tomato"
+  ]
+}

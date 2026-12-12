@@ -1,0 +1,18 @@
+# LocateAnything-Pro LoRA 训练配置草案
+base_model: D:/date/models/LocateAnything-3B
+output_dir: D:/date/contemporary file/locateanything_pro_workflow/models/lora_v1
+train_file: D:/date/contemporary file/locateanything_pro_workflow/datasets/v1_seed/train.jsonl
+val_file: D:/date/contemporary file/locateanything_pro_workflow/datasets/v1_seed/val.jsonl
+precision: fp16
+method: lora
+freeze_vision_tower: true
+batch_size: 1
+gradient_accumulation_steps: 8
+learning_rate: 0.00002
+epochs: 1
+quality_weights:
+  A: 1.0
+  B: 0.4
+  C: 0.0
+  D: 0.0
+notes: "先跑通小规模 LoRA 链路，不做全量微调。"

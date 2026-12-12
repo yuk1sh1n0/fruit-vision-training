@@ -1,0 +1,12 @@
+{
+  "good": {
+    "id": 1,
+    "description": "完好、成熟、可采摘、可食用状态的水果",
+    "source_labels": ["good_harvestable", "good_harvestable_real_scene", "good_harvestable_real_scene", "fresh", "ripe_good", "perfect"]
+  },
+  "bad": {
+    "id": 0,
+    "description": "腐烂、霉变、明显坏果、严重斑点、过熟、未熟、瑕疵或非完好状态",
+    "source_labels": ["rotten", "moldy", "blemished", "bruised", "overripe", "unripe", "imperfect", "unknown_user_kept"]
+  }
+}

@@ -1,0 +1,1271 @@
+{
+  "time": "2026-07-19 18:09:06",
+  "count": 129,
+  "grade_counts": {
+    "A": 1,
+    "B": 108,
+    "C": 0,
+    "D": 19,
+    "negative": 1
+  },
+  "results": [
+    {
+      "image_id": "000003",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 9,
+      "categories": {
+        "eggplant": 3,
+        "onion": 1,
+        "pepper": 3,
+        "tomato": 1,
+        "zucchini": 1
+      },
+      "expected": 39
+    },
+    {
+      "image_id": "000008",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 82,
+      "categories": {
+        "blueberry": 82
+      },
+      "expected": 140
+    },
+    {
+      "image_id": "000013",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 16,
+      "categories": {
+        "apple": 16
+      },
+      "expected": 100
+    },
+    {
+      "image_id": "000016",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 16,
+      "categories": {
+        "orange": 16
+      },
+      "expected": 30
+    },
+    {
+      "image_id": "000018",
+      "grade": "A",
+      "reason": "count roughly matches GPT estimate",
+      "detections": 2,
+      "categories": {
+        "apple": 2
+      },
+      "expected": 2
+    },
+    {
+      "image_id": "000020",
+      "grade": "negative",
+      "reason": "no target object from GPT label",
+      "detections": 0,
+      "categories": {},
+      "expected": 0
+    },
+    {
+      "image_id": "000028",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 15,
+      "categories": {
+        "pear": 15
+      },
+      "expected": 30
+    },
+    {
+      "image_id": "real_0001",
+      "grade": "D",
+      "reason": "zero detection after refine",
+      "detections": 0,
+      "categories": {},
+      "expected": 0
+    },
+    {
+      "image_id": "real_0002",
+      "grade": "D",
+      "reason": "zero detection after refine",
+      "detections": 0,
+      "categories": {},
+      "expected": 0
+    },
+    {
+      "image_id": "real_0003",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 21,
+      "categories": {
+        "orange": 21
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0004",
+      "grade": "D",
+      "reason": "zero detection after refine",
+      "detections": 0,
+      "categories": {},
+      "expected": 0
+    },
+    {
+      "image_id": "real_0005",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 1,
+      "categories": {
+        "pear": 1
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0006",
+      "grade": "D",
+      "reason": "zero detection after refine",
+      "detections": 0,
+      "categories": {},
+      "expected": 0
+    },
+    {
+      "image_id": "real_0007",
+      "grade": "D",
+      "reason": "zero detection after refine",
+      "detections": 0,
+      "categories": {},
+      "expected": 0
+    },
+    {
+      "image_id": "real_0008",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 21,
+      "categories": {
+        "orange": 21
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0009",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 21,
+      "categories": {
+        "orange": 21
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0010",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 3,
+      "categories": {
+        "orange": 3
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0011",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 19,
+      "categories": {
+        "orange": 19
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0012",
+      "grade": "D",
+      "reason": "zero detection after refine",
+      "detections": 0,
+      "categories": {},
+      "expected": 0
+    },
+    {
+      "image_id": "real_0013",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 7,
+      "categories": {
+        "orange": 7
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0014",
+      "grade": "D",
+      "reason": "zero detection after refine",
+      "detections": 0,
+      "categories": {},
+      "expected": 0
+    },
+    {
+      "image_id": "real_0015",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 5,
+      "categories": {
+        "orange": 5
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0016",
+      "grade": "D",
+      "reason": "zero detection after refine",
+      "detections": 0,
+      "categories": {},
+      "expected": 0
+    },
+    {
+      "image_id": "real_0017",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 5,
+      "categories": {
+        "orange": 5
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0018",
+      "grade": "D",
+      "reason": "zero detection after refine",
+      "detections": 0,
+      "categories": {},
+      "expected": 0
+    },
+    {
+      "image_id": "real_0019",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 19,
+      "categories": {
+        "orange": 19
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0020",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 21,
+      "categories": {
+        "orange": 21
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0021",
+      "grade": "D",
+      "reason": "zero detection after refine",
+      "detections": 0,
+      "categories": {},
+      "expected": 0
+    },
+    {
+      "image_id": "real_0022",
+      "grade": "D",
+      "reason": "zero detection after refine",
+      "detections": 0,
+      "categories": {},
+      "expected": 0
+    },
+    {
+      "image_id": "real_0023",
+      "grade": "D",
+      "reason": "zero detection after refine",
+      "detections": 0,
+      "categories": {},
+      "expected": 0
+    },
+    {
+      "image_id": "real_0024",
+      "grade": "D",
+      "reason": "zero detection after refine",
+      "detections": 0,
+      "categories": {},
+      "expected": 0
+    },
+    {
+      "image_id": "real_0025",
+      "grade": "D",
+      "reason": "zero detection after refine",
+      "detections": 0,
+      "categories": {},
+      "expected": 0
+    },
+    {
+      "image_id": "real_0026",
+      "grade": "D",
+      "reason": "zero detection after refine",
+      "detections": 0,
+      "categories": {},
+      "expected": 0
+    },
+    {
+      "image_id": "real_0027",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 1,
+      "categories": {
+        "orange": 1
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0028",
+      "grade": "D",
+      "reason": "zero detection after refine",
+      "detections": 0,
+      "categories": {},
+      "expected": 0
+    },
+    {
+      "image_id": "real_0029",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 1,
+      "categories": {
+        "orange": 1
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0030",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 20,
+      "categories": {
+        "apple": 20
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0031",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 5,
+      "categories": {
+        "apple": 5
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0032",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 1,
+      "categories": {
+        "apple": 1
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0033",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 6,
+      "categories": {
+        "apple": 6
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0034",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 21,
+      "categories": {
+        "apple": 21
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0035",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 19,
+      "categories": {
+        "apple": 19
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0036",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 20,
+      "categories": {
+        "apple": 20
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0037",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 21,
+      "categories": {
+        "apple": 21
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0038",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 21,
+      "categories": {
+        "apple": 21
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0039",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 21,
+      "categories": {
+        "apple": 21
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0040",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 20,
+      "categories": {
+        "apple": 20
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0041",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 20,
+      "categories": {
+        "apple": 20
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0043",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 20,
+      "categories": {
+        "apple": 20
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0044",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 13,
+      "categories": {
+        "apple": 13
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0045",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 21,
+      "categories": {
+        "apple": 21
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0046",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 6,
+      "categories": {
+        "apple": 6
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0047",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 21,
+      "categories": {
+        "apple": 21
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0048",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 18,
+      "categories": {
+        "apple": 18
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0049",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 1,
+      "categories": {
+        "apple": 1
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0050",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 20,
+      "categories": {
+        "apple": 20
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0051",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 20,
+      "categories": {
+        "apple": 20
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0052",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 21,
+      "categories": {
+        "apple": 21
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0053",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 2,
+      "categories": {
+        "apple": 2
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0054",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 20,
+      "categories": {
+        "apple": 20
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0055",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 19,
+      "categories": {
+        "apple": 19
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0056",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 21,
+      "categories": {
+        "apple": 21
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0057",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 1,
+      "categories": {
+        "apple": 1
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0058",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 5,
+      "categories": {
+        "apple": 5
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0059",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 20,
+      "categories": {
+        "apple": 20
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0060",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 18,
+      "categories": {
+        "orange": 18
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0061",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 20,
+      "categories": {
+        "orange": 20
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0062",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 15,
+      "categories": {
+        "orange": 15
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0063",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 16,
+      "categories": {
+        "orange": 16
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0064",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 13,
+      "categories": {
+        "orange": 13
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0065",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 16,
+      "categories": {
+        "orange": 16
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0066",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 15,
+      "categories": {
+        "orange": 15
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0067",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 16,
+      "categories": {
+        "orange": 16
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0068",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 3,
+      "categories": {
+        "orange": 3
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0069",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 15,
+      "categories": {
+        "orange": 15
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0070",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 16,
+      "categories": {
+        "orange": 16
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0071",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 16,
+      "categories": {
+        "orange": 16
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0072",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 15,
+      "categories": {
+        "orange": 15
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0073",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 16,
+      "categories": {
+        "orange": 16
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0074",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 6,
+      "categories": {
+        "orange": 6
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0075",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 15,
+      "categories": {
+        "orange": 15
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0076",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 7,
+      "categories": {
+        "orange": 7
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0077",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 16,
+      "categories": {
+        "orange": 16
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0078",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 14,
+      "categories": {
+        "orange": 14
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0079",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 16,
+      "categories": {
+        "orange": 16
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0080",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 11,
+      "categories": {
+        "orange": 11
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0081",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 15,
+      "categories": {
+        "orange": 15
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0082",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 15,
+      "categories": {
+        "orange": 15
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0083",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 12,
+      "categories": {
+        "orange": 12
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0084",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 1,
+      "categories": {
+        "orange": 1
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0085",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 16,
+      "categories": {
+        "orange": 16
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0086",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 16,
+      "categories": {
+        "orange": 16
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0087",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 5,
+      "categories": {
+        "orange": 5
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0088",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 16,
+      "categories": {
+        "pear": 16
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0089",
+      "grade": "D",
+      "reason": "zero detection after refine",
+      "detections": 0,
+      "categories": {},
+      "expected": 0
+    },
+    {
+      "image_id": "real_0090",
+      "grade": "D",
+      "reason": "zero detection after refine",
+      "detections": 0,
+      "categories": {},
+      "expected": 0
+    },
+    {
+      "image_id": "real_0091",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 14,
+      "categories": {
+        "pear": 14
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0092",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 3,
+      "categories": {
+        "pear": 3
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0093",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 3,
+      "categories": {
+        "pear": 3
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0094",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 3,
+      "categories": {
+        "pear": 3
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0095",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 2,
+      "categories": {
+        "pear": 2
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0096",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 3,
+      "categories": {
+        "pear": 3
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0097",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 7,
+      "categories": {
+        "pear": 7
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0098",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 16,
+      "categories": {
+        "pear": 16
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0099",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 5,
+      "categories": {
+        "pear": 5
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0100",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 15,
+      "categories": {
+        "pear": 15
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0101",
+      "grade": "D",
+      "reason": "zero detection after refine",
+      "detections": 0,
+      "categories": {},
+      "expected": 0
+    },
+    {
+      "image_id": "real_0102",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 4,
+      "categories": {
+        "pear": 4
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0103",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 8,
+      "categories": {
+        "pear": 8
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0104",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 3,
+      "categories": {
+        "pear": 3
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0105",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 9,
+      "categories": {
+        "peach": 9
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0108",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 15,
+      "categories": {
+        "peach": 15
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0109",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 16,
+      "categories": {
+        "peach": 16
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0111",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 15,
+      "categories": {
+        "plum": 15
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0112",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 16,
+      "categories": {
+        "plum": 16
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0113",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 16,
+      "categories": {
+        "plum": 16
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0114",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 6,
+      "categories": {
+        "plum": 6
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0115",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 14,
+      "categories": {
+        "plum": 14
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0118",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 15,
+      "categories": {
+        "plum": 15
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0119",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 14,
+      "categories": {
+        "plum": 14
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0120",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 12,
+      "categories": {
+        "plum": 12
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0121",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 16,
+      "categories": {
+        "plum": 16
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0122",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 1,
+      "categories": {
+        "plum": 1
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0123",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 1,
+      "categories": {
+        "plum": 1
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0124",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 15,
+      "categories": {
+        "plum": 15
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0125",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 14,
+      "categories": {
+        "plum": 14
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0126",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 8,
+      "categories": {
+        "plum": 8
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0127",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 3,
+      "categories": {
+        "plum": 3
+      },
+      "expected": 0
+    },
+    {
+      "image_id": "real_0128",
+      "grade": "B",
+      "reason": "usable after human review",
+      "detections": 15,
+      "categories": {
+        "plum": 15
+      },
+      "expected": 0
+    }
+  ],
+  "outputs": {
+    "merged_annotations": "D:\\date\\contemporary file\\locateanything_pro_workflow\\hard_cases\\review_needed\\merged_annotations.jsonl",
+    "manual_review_template": "D:\\date\\contemporary file\\locateanything_pro_workflow\\hard_cases\\review_needed\\manual_review_template.csv"
+  }
+}

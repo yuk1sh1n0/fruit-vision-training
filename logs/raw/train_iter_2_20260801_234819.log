@@ -1,0 +1,342 @@
+FruitQuality-Pro training iteration 2
+time=2026-08-01 23:48:19
+before_verify={"label": "before_iter_2", "image_count": 73, "manifest_rows": 73, "invalid": [], "missing_files_from_manifest": [], "files_without_manifest": [], "quality_label_counts": {"imperfect": 12, "rotten": 19, "blemished": 5, "unripe": 16, "good_harvestable": 5, "good_harvestable_real_scene": 16}, "normalized_counts": {"good": 21, "bad": 52}}
+
+
+===== RUN scripts/01_collect_current_images.py =====
+{
+  "time": "2026-08-01 23:48:19",
+  "collected_count": 73,
+  "invalid": [],
+  "missing_manifest": [],
+  "pending_dir": "D:\\date\\contemporary file\\fruit_quality_workflow\\hard_cases\\pending"
+}
+
+[exit_code] 0
+
+===== RUN scripts/02_export_dataset.py =====
+{
+  "time": "2026-08-01 23:48:21",
+  "exported": 73,
+  "label_counts": {
+    "good": 21,
+    "bad": 52
+  },
+  "skipped": [],
+  "annotations": "D:\\date\\contemporary file\\fruit_quality_workflow\\datasets\\v1_seed\\annotations.jsonl"
+}
+
+[exit_code] 0
+
+===== RUN scripts/03_split_train_val_test.py =====
+{
+  "time": "2026-08-01 23:48:21",
+  "counts": {
+    "train": 51,
+    "val": 11,
+    "test": 11
+  },
+  "label_counts": {
+    "train": {
+      "good": 15,
+      "bad": 36
+    },
+    "val": {
+      "good": 3,
+      "bad": 8
+    },
+    "test": {
+      "good": 3,
+      "bad": 8
+    }
+  }
+}
+
+[exit_code] 0
+
+===== RUN scripts/04_train_baseline_numpy.py =====
+{
+  "time": "2026-08-01 23:48:23",
+  "model": "D:\\date\\contemporary file\\fruit_quality_workflow\\models\\baseline_numpy_v2_label_truth.npz",
+  "label_policy": "manifest/source labels are ground truth; prediction conflicts are model errors, not label challenges",
+  "losses": [
+    [
+      1,
+      0.6931477189064026
+    ],
+    [
+      100,
+      0.37705567479133606
+    ],
+    [
+      300,
+      0.2556411325931549
+    ],
+    [
+      600,
+      0.1827489286661148
+    ],
+    [
+      1200,
+      0.12430562824010849
+    ],
+    [
+      1800,
+      0.09897173941135406
+    ]
+  ],
+  "train": {
+    "count": 51,
+    "accuracy": 1.0,
+    "good": 15,
+    "bad": 36
+  },
+  "val": {
+    "count": 11,
+    "accuracy": 0.7272727272727273,
+    "good": 3,
+    "bad": 8
+  },
+  "test": {
+    "count": 11,
+    "accuracy": 0.6363636363636364,
+    "good": 3,
+    "bad": 8
+  },
+  "note": "v2 uses label-truth policy, class weighting, light augmentation, and richer color/spatial features; still a small-data baseline."
+}
+
+[exit_code] 0
+
+===== RUN scripts/05_predict_and_grade.py =====
+{
+  "time": "2026-08-01 23:48:25",
+  "label_policy": "source/manifest labels are ground truth; C means model error/training hard case",
+  "count": 73,
+  "accuracy_all_labeled": 0.9041095890410958,
+  "grade_counts": {
+    "A": 58,
+    "B": 8,
+    "C": 7,
+    "D": 0
+  },
+  "training_hard_case_count": 7,
+  "predicted_dir": "D:\\date\\contemporary file\\fruit_quality_workflow\\hard_cases\\predicted",
+  "hard_case_dir": "D:\\date\\contemporary file\\fruit_quality_workflow\\hard_cases\\review_needed"
+}
+
+[exit_code] 0
+
+===== RUN scripts/06_make_review_sheet.py =====
+{
+  "time": "2026-08-01 23:48:25",
+  "label_policy": "source/manifest labels are ground truth",
+  "training_hard_case_count": 7,
+  "training_hard_cases_csv": "D:\\date\\contemporary file\\fruit_quality_workflow\\hard_cases\\review_needed\\training_hard_cases_label_truth.csv",
+  "legacy_manual_review_template": "D:\\date\\contemporary file\\fruit_quality_workflow\\hard_cases\\review_needed\\manual_review_template.csv",
+  "hard_case_jsonl": "D:\\date\\contemporary file\\fruit_quality_workflow\\hard_cases\\review_needed\\training_hard_cases_label_truth.jsonl",
+  "contact_sheet": "D:\\date\\contemporary file\\fruit_quality_workflow\\reports\\training_hard_cases_contact_sheet.jpg"
+}
+
+[exit_code] 0
+
+after_verify={"label": "after_iter_2", "image_count": 73, "manifest_rows": 73, "invalid": [], "missing_files_from_manifest": [], "files_without_manifest": [], "quality_label_counts": {"imperfect": 12, "rotten": 19, "blemished": 5, "unripe": 16, "good_harvestable": 5, "good_harvestable_real_scene": 16}, "normalized_counts": {"good": 21, "bad": 52}}
+summary={
+  "iteration": 2,
+  "ok": true,
+  "log_path": "D:\\date\\contemporary file\\fruit_quality_workflow\\logs\\train_iter_2_20260801_234819.log",
+  "snapshot_dir": "D:\\date\\contemporary file\\fruit_quality_workflow\\reports\\train_iter_2_20260801_234819_snapshot",
+  "before": {
+    "label": "before_iter_2",
+    "image_count": 73,
+    "manifest_rows": 73,
+    "invalid": [],
+    "missing_files_from_manifest": [],
+    "files_without_manifest": [],
+    "quality_label_counts": {
+      "imperfect": 12,
+      "rotten": 19,
+      "blemished": 5,
+      "unripe": 16,
+      "good_harvestable": 5,
+      "good_harvestable_real_scene": 16
+    },
+    "normalized_counts": {
+      "good": 21,
+      "bad": 52
+    }
+  },
+  "after": {
+    "label": "after_iter_2",
+    "image_count": 73,
+    "manifest_rows": 73,
+    "invalid": [],
+    "missing_files_from_manifest": [],
+    "files_without_manifest": [],
+    "quality_label_counts": {
+      "imperfect": 12,
+      "rotten": 19,
+      "blemished": 5,
+      "unripe": 16,
+      "good_harvestable": 5,
+      "good_harvestable_real_scene": 16
+    },
+    "normalized_counts": {
+      "good": 21,
+      "bad": 52
+    }
+  },
+  "train_report": {
+    "time": "2026-08-01 23:48:23",
+    "model": "D:\\date\\contemporary file\\fruit_quality_workflow\\models\\baseline_numpy_v2_label_truth.npz",
+    "label_policy": "manifest/source labels are ground truth; prediction conflicts are model errors, not label challenges",
+    "losses": [
+      [
+        1,
+        0.6931477189064026
+      ],
+      [
+        100,
+        0.37705567479133606
+      ],
+      [
+        300,
+        0.2556411325931549
+      ],
+      [
+        600,
+        0.1827489286661148
+      ],
+      [
+        1200,
+        0.12430562824010849
+      ],
+      [
+        1800,
+        0.09897173941135406
+      ]
+    ],
+    "train": {
+      "count": 51,
+      "accuracy": 1.0,
+      "good": 15,
+      "bad": 36
+    },
+    "val": {
+      "count": 11,
+      "accuracy": 0.7272727272727273,
+      "good": 3,
+      "bad": 8
+    },
+    "test": {
+      "count": 11,
+      "accuracy": 0.6363636363636364,
+      "good": 3,
+      "bad": 8
+    },
+    "note": "v2 uses label-truth policy, class weighting, light augmentation, and richer color/spatial features; still a small-data baseline."
+  },
+  "predict_report": {
+    "time": "2026-08-01 23:48:25",
+    "label_policy": "source/manifest labels are ground truth; C means model error/training hard case",
+    "count": 73,
+    "accuracy_all_labeled": 0.9041095890410958,
+    "grade_counts": {
+      "A": 58,
+      "B": 8,
+      "C": 7,
+      "D": 0
+    },
+    "training_hard_case_count": 7,
+    "predicted_dir": "D:\\date\\contemporary file\\fruit_quality_workflow\\hard_cases\\predicted",
+    "hard_case_dir": "D:\\date\\contemporary file\\fruit_quality_workflow\\hard_cases\\review_needed"
+  },
+  "review_report": {
+    "time": "2026-08-01 23:48:25",
+    "label_policy": "source/manifest labels are ground truth",
+    "training_hard_case_count": 7,
+    "training_hard_cases_csv": "D:\\date\\contemporary file\\fruit_quality_workflow\\hard_cases\\review_needed\\training_hard_cases_label_truth.csv",
+    "legacy_manual_review_template": "D:\\date\\contemporary file\\fruit_quality_workflow\\hard_cases\\review_needed\\manual_review_template.csv",
+    "hard_case_jsonl": "D:\\date\\contemporary file\\fruit_quality_workflow\\hard_cases\\review_needed\\training_hard_cases_label_truth.jsonl",
+    "contact_sheet": "D:\\date\\contemporary file\\fruit_quality_workflow\\reports\\training_hard_cases_contact_sheet.jpg"
+  },
+  "hard_cases": [
+    {
+      "image": "quality_0016.jpg",
+      "truth_label": "bad",
+      "pred_label": "good",
+      "prob_good": "0.6522",
+      "confidence": "0.6522",
+      "fruit_type": "apple",
+      "source_quality_label": "rotten",
+      "use_for_retrain": "yes",
+      "notes": "label-truth: model prediction is wrong; add as training hard case, do not override label"
+    },
+    {
+      "image": "quality_0020.jpg",
+      "truth_label": "bad",
+      "pred_label": "good",
+      "prob_good": "0.7039",
+      "confidence": "0.7039",
+      "fruit_type": "apple",
+      "source_quality_label": "unripe",
+      "use_for_retrain": "yes",
+      "notes": "label-truth: model prediction is wrong; add as training hard case, do not override label"
+    },
+    {
+      "image": "quality_0024.jpg",
+      "truth_label": "good",
+      "pred_label": "bad",
+      "prob_good": "0.3090",
+      "confidence": "0.6910",
+      "fruit_type": "peach",
+      "source_quality_label": "good_harvestable",
+      "use_for_retrain": "yes",
+      "notes": "label-truth: model prediction is wrong; add as training hard case, do not override label"
+    },
+    {
+      "image": "quality_0027.jpg",
+      "truth_label": "bad",
+      "pred_label": "good",
+      "prob_good": "0.9719",
+      "confidence": "0.9719",
+      "fruit_type": "orange",
+      "source_quality_label": "unripe",
+      "use_for_retrain": "yes",
+      "notes": "label-truth: model prediction is wrong; add as training hard case, do not override label"
+    },
+    {
+      "image": "quality_0037.jpg",
+      "truth_label": "bad",
+      "pred_label": "good",
+      "prob_good": "0.9595",
+      "confidence": "0.9595",
+      "fruit_type": "fruit",
+      "source_quality_label": "imperfect",
+      "use_for_retrain": "yes",
+      "notes": "label-truth: model prediction is wrong; add as training hard case, do not override label"
+    },
+    {
+      "image": "quality_0072.jpg",
+      "truth_label": "good",
+      "pred_label": "bad",
+      "prob_good": "0.0050",
+      "confidence": "0.9950",
+      "fruit_type": "apricot",
+      "source_quality_label": "good_harvestable_real_scene",
+      "use_for_retrain": "yes",
+      "notes": "label-truth: model prediction is wrong; add as training hard case, do not override label"
+    },
+    {
+      "image": "quality_0073.jpg",
+      "truth_label": "good",
+      "pred_label": "bad",
+      "prob_good": "0.2582",
+      "confidence": "0.7418",
+      "fruit_type": "apricot",
+      "source_quality_label": "good_harvestable_real_scene",
+      "use_for_retrain": "yes",
+      "notes": "label-truth: model prediction is wrong; add as training hard case, do not override label"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "min_image_size": 64,
+  "review_confidence_threshold": 0.65,
+  "high_confidence_threshold": 0.80,
+  "bad_source_labels": ["rotten", "moldy", "blemished", "bruised", "overripe", "unripe", "imperfect", "unknown_user_kept"],
+  "good_source_labels": ["good_harvestable", "good_harvestable_real_scene", "fresh", "ripe_good", "perfect"]
+}

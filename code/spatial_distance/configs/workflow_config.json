@@ -1,0 +1,25 @@
+{
+  "schema_version": "4.0",
+  "workflow_name": "blender_single_fruit_model_wide_camera_xyz",
+  "purpose": "Use one true 3D fruit model in a wide-angle camera view and label its world XYZ position and projected box.",
+  "paths": {
+    "workflow_dir": "D:/date/contemporary file/blender_spatial_fruit_workflow",
+    "model_source_dir": "D:/date/contemporary file/fruit model",
+    "model_manifest": "D:/date/contemporary file/blender_spatial_fruit_workflow/model_assets/model_manifest.jsonl"
+  },
+  "execution": {"mode": "open_blender_gui_only"},
+  "dataset": {"name": "fruit_single_target_wide_camera", "annotation_schema": "single_true_3d_model_world_xyz_plus_projected_bbox"},
+  "camera": {
+    "mode": "single_target_wide", "fixed_location_m": [0.0, 0.0, 1.05],
+    "look_at_m": [0.0, 1.0, 0.95], "focal_length_mm": 14, "sensor_width_mm": 8.8, "sensor_height_mm": 6.6,
+    "resolution_x": 768, "resolution_y": 768,
+    "yaw_degrees": [0, 45, 90, 135, 180, 225, 270, 315], "pitch_degrees": [-20, 0, 20]
+  },
+  "room": {
+    "size_m": [3.0, 3.0, 2.2], "single_target_distance_m": [1.05, 1.35], "single_target_x_m": [-0.30, 0.30], "single_target_z_m": [0.72, 1.02],
+    "fruits_per_scene": [1, 1], "model_max_dimension_m": [0.16, 0.23], "minimum_camera_to_fruit_distance_m": 0.45,
+    "minimum_center_separation_m": 0.22
+  },
+  "render": {"engine": "BLENDER_EEVEE_NEXT", "samples": 32, "world_background": [0.62, 0.66, 0.70], "light_energy": 650},
+  "labels": {"minimum_visible_bbox_px": 24, "minimum_bbox_margin_px": 16, "view_selection": "single target must be visible in the wide-angle frame", "coordinates": "world XYZ in meters; camera coordinates use Blender camera convention"}
+}

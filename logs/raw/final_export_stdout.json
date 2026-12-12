@@ -1,0 +1,83 @@
+{
+  "exported": 110,
+  "skipped": [
+    {
+      "image": "real_0001.jpg",
+      "reason": "grade D not exported"
+    },
+    {
+      "image": "real_0002.jpg",
+      "reason": "grade D not exported"
+    },
+    {
+      "image": "real_0004.jpg",
+      "reason": "grade D not exported"
+    },
+    {
+      "image": "real_0006.jpg",
+      "reason": "grade D not exported"
+    },
+    {
+      "image": "real_0007.jpg",
+      "reason": "grade D not exported"
+    },
+    {
+      "image": "real_0012.jpg",
+      "reason": "grade D not exported"
+    },
+    {
+      "image": "real_0014.jpg",
+      "reason": "grade D not exported"
+    },
+    {
+      "image": "real_0016.jpg",
+      "reason": "grade D not exported"
+    },
+    {
+      "image": "real_0018.jpg",
+      "reason": "grade D not exported"
+    },
+    {
+      "image": "real_0021.jpg",
+      "reason": "grade D not exported"
+    },
+    {
+      "image": "real_0022.jpg",
+      "reason": "grade D not exported"
+    },
+    {
+      "image": "real_0023.jpg",
+      "reason": "grade D not exported"
+    },
+    {
+      "image": "real_0024.jpg",
+      "reason": "grade D not exported"
+    },
+    {
+      "image": "real_0025.jpg",
+      "reason": "grade D not exported"
+    },
+    {
+      "image": "real_0026.jpg",
+      "reason": "grade D not exported"
+    },
+    {
+      "image": "real_0028.jpg",
+      "reason": "grade D not exported"
+    },
+    {
+      "image": "real_0089.jpg",
+      "reason": "grade D not exported"
+    },
+    {
+      "image": "real_0090.jpg",
+      "reason": "grade D not exported"
+    },
+    {
+      "image": "real_0101.jpg",
+      "reason": "grade D not exported"
+    }
+  ],
+  "dataset_dir": "D:\\date\\contemporary file\\locateanything_pro_workflow\\datasets\\v1_seed",
+  "annotations": "D:\\date\\contemporary file\\locateanything_pro_workflow\\datasets\\v1_seed\\annotations.jsonl"
+}

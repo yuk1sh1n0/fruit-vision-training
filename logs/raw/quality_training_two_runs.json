@@ -1,0 +1,69 @@
+{
+  "log_type": "whole_fruit_quality_task",
+  "workflow_dir": "D:/date/contemporary file/fruit_quality_workflow",
+  "last_updated": "2026-08-01 23:48:25",
+  "label_policy": "manifest/source labels are ground truth; prediction conflicts are model errors",
+  "final_dataset": {
+    "images": 73,
+    "manifest_rows": 73,
+    "manifest_missing_files": 0,
+    "files_without_manifest": 0,
+    "invalid_images": 0,
+    "normalized_labels": {
+      "good": 21,
+      "bad": 52
+    },
+    "raw_quality_labels": {
+      "imperfect": 12,
+      "rotten": 19,
+      "blemished": 5,
+      "unripe": 16,
+      "good_harvestable": 5,
+      "good_harvestable_real_scene": 16
+    }
+  },
+  "collection_history": {
+    "good_real_keyword_inaturalist_staged": 42,
+    "good_real_keyword_inaturalist_accepted": 5,
+    "good_real_correct_taxa_staged": 35,
+    "good_real_correct_taxa_accepted": 10,
+    "wrong_taxon_inaturalist_staged": 28,
+    "wrong_taxon_inaturalist_accepted": 0,
+    "wrong_taxon_batch_quarantined": true,
+    "polluted_images_quarantined": 23,
+    "bing_good_candidate_batch_accepted": 5
+  },
+  "dataset_split": {
+    "train": 51,
+    "val": 11,
+    "test": 11,
+    "train_labels": {"good": 15, "bad": 36},
+    "val_labels": {"good": 3, "bad": 8},
+    "test_labels": {"good": 3, "bad": 8}
+  },
+  "latest_model": {
+    "path": "D:/date/contemporary file/fruit_quality_workflow/models/baseline_numpy_v2_label_truth.npz",
+    "train_accuracy": 1.0,
+    "val_accuracy": 0.7272727272727273,
+    "test_accuracy": 0.6363636363636364,
+    "all_labeled_accuracy": 0.9041095890410958,
+    "grades": {"A": 58, "B": 8, "C": 7, "D": 0},
+    "training_hard_cases": 7
+  },
+  "two_latest_runs": {
+    "run_1_log": "D:/date/contemporary file/fruit_quality_workflow/logs/train_iter_1_20260801_234811.log",
+    "run_2_log": "D:/date/contemporary file/fruit_quality_workflow/logs/train_iter_2_20260801_234819.log",
+    "both_runs_completed": true,
+    "results_identical": true
+  },
+  "key_files": {
+    "manifest": "D:/date/contemporary file/fruit_quality_workflow/manifests/source_manifest.csv",
+    "workflow_doc": "D:/date/contemporary file/fruit_quality_workflow/FruitQuality-Pro工作流.md",
+    "dataset_annotations": "D:/date/contemporary file/fruit_quality_workflow/datasets/v1_seed/annotations.jsonl",
+    "hard_cases_csv": "D:/date/contemporary file/fruit_quality_workflow/hard_cases/review_needed/training_hard_cases_label_truth.csv",
+    "hard_cases_contact": "D:/date/contemporary file/fruit_quality_workflow/reports/training_hard_cases_contact_sheet.jpg",
+    "training_report": "D:/date/contemporary file/fruit_quality_workflow/reports/baseline_train_report.json",
+    "prediction_report": "D:/date/contemporary file/fruit_quality_workflow/reports/predict_and_grade_report.json"
+  },
+  "note": "This replaces the old two-run summary content with a whole-task log. Detailed per-run logs and report snapshots are retained separately."
+}

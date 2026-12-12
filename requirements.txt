@@ -1,0 +1,36 @@
+# ============================================================================
+# Fruit Vision Training — Python dependencies
+#
+# Three pipelines share one repo but have different dependency profiles:
+#   * localization      -> LocateAnything-3B inference (torch + transformers)
+#   * quality           -> hand-crafted features + numpy logistic regression
+#   * spatial_distance  -> Blender 3D rendering + real-camera distance capture
+#
+# Install the common subset for everything except GPU localization:
+#     pip install -r requirements.txt
+# ============================================================================
+
+# --- Common numeric / imaging (all pipelines) --------------------------------
+numpy>=1.24
+Pillow>=10.0
+
+# --- Localization: LocateAnything-3B (GPU inference) -------------------------
+# NOTE: torch must match your CUDA driver. This project used PyTorch 2.8.0 cu128
+# on an RTX 5060 Laptop (Blackwell, sm_120) with driver 13.1.
+torch>=2.4
+transformers>=4.44
+accelerate>=0.30
+sentencepiece>=0.1.99
+
+# --- Image acquisition (real-photo download scripts) -------------------------
+requests>=2.31
+
+# --- Spatial distance: Blender 3D pipeline -----------------------------------
+# bpy is NOT installable via pip. It is bundled with Blender (>= 3.x).
+# Run the spatial_distance scripts with Blender's own Python interpreter, e.g.:
+#     "C:\Program Files\Blender Foundation\Blender 4.x\4.x\python\bin\python.exe"
+# The BlenderMCP addon is used to execute bpy code in an already-open Blender GUI.
+
+# --- Real-camera capture (live_view / metrics) -------------------------------
+# live_view.py streams a USB camera via ffmpeg (external binary) into numpy
+# frames displayed with Tkinter (Python stdlib). No cv2 required.

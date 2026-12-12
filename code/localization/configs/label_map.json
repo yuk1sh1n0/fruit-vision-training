@@ -1,0 +1,112 @@
+{
+  "apple": {
+    "id": 0,
+    "zh": "苹果",
+    "aliases": [
+      "苹果",
+      "红苹果",
+      "青苹果",
+      "apple",
+      "red apple",
+      "green apple",
+      "apple fruit"
+    ]
+  },
+  "banana": {
+    "id": 1,
+    "zh": "香蕉",
+    "aliases": [
+      "香蕉",
+      "banana",
+      "banana fruit"
+    ]
+  },
+  "orange": {
+    "id": 2,
+    "zh": "橙子",
+    "aliases": [
+      "橙子",
+      "橙",
+      "orange",
+      "citrus"
+    ]
+  },
+  "pear": {
+    "id": 3,
+    "zh": "梨",
+    "aliases": [
+      "梨",
+      "pear",
+      "asian pear"
+    ]
+  },
+  "peach": {
+    "id": 4,
+    "zh": "桃子",
+    "aliases": [
+      "桃",
+      "桃子",
+      "peach",
+      "nectarine"
+    ]
+  },
+  "tomato": {
+    "id": 5,
+    "zh": "西红柿",
+    "aliases": [
+      "西红柿",
+      "番茄",
+      "tomato"
+    ]
+  },
+  "grape": {
+    "id": 6,
+    "zh": "葡萄",
+    "aliases": [
+      "葡萄",
+      "grape",
+      "grape cluster"
+    ]
+  },
+  "strawberry": {
+    "id": 7,
+    "zh": "草莓",
+    "aliases": [
+      "草莓",
+      "strawberry"
+    ]
+  },
+  "blueberry": {
+    "id": 8,
+    "zh": "蓝莓",
+    "aliases": [
+      "蓝莓",
+      "blueberry"
+    ]
+  },
+  "lemon": {
+    "id": 9,
+    "zh": "柠檬",
+    "aliases": [
+      "柠檬",
+      "lemon"
+    ]
+  },
+  "mango": {
+    "id": 10,
+    "zh": "芒果",
+    "aliases": [
+      "芒果",
+      "mango"
+    ]
+  },
+  "kiwi": {
+    "id": 11,
+    "zh": "猕猴桃",
+    "aliases": [
+      "猕猴桃",
+      "奇异果",
+      "kiwi"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+# FruitQuality-Pro baseline 训练配置
+workflow_dir: D:/date/contemporary file/fruit_quality_workflow
+image_dir: D:/date/contemporary file/fruit_quality_workflow/images
+manifest: D:/date/contemporary file/fruit_quality_workflow/manifests/source_manifest.csv
+dataset_dir: D:/date/contemporary file/fruit_quality_workflow/datasets/v1_seed
+model_path: D:/date/contemporary file/fruit_quality_workflow/models/baseline_numpy_v1.npz
+seed: 20260730
+split:
+  train: 0.7
+  val: 0.15
+  test: 0.15
+baseline:
+  image_size: 128
+  epochs: 1200
+  learning_rate: 0.05
+  l2: 0.001
+  review_confidence_threshold: 0.65
+notes: "先跑通可验证基线；后续数据量足够后替换为 CLIP/ResNet/VLM 微调。"
